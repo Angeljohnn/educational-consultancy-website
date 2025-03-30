@@ -1,0 +1,541 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+
+        /* Header Section */
+        .header1 {
+            background-color: #5a4979;
+            color: #fff;
+            padding: 20px 0;
+            display: flex;
+            flex-direction: column; /* Stack title and subtitle */
+            align-items: center; /* Center align items */
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            position: relative; /* Position for subtitle animation */
+            overflow: hidden; /* Contain the animated elements */
+        }
+
+        .header1 h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: bold;
+            padding: 0;
+            opacity: 1; /* Ensure title is visible */
+        }
+
+        .header1 h2 {
+            margin: 5px 0 0; /* Adjust margin */
+            font-size: 1.5rem; /* Font size for subtitle */
+            font-weight: normal; /* Normal weight for subtitle */
+            color: #dcdcdc; /* Lighter color for subtitle */
+            opacity: 0; /* Start hidden */
+            transform: translateY(20px); /* Slide from below */
+            transition: opacity 0.3s ease, transform 0.3s ease; /* Smooth transition */
+        }
+
+        /* Add fade-in effect for body */
+        body {
+            animation: fadeIn 1s; /* Optional: Add fade-in effect for the body */
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Navigation Bar */
+        .nav1 {
+            display: flex;
+            justify-content: space-between;
+            background-color:#6d69aa;
+            padding: 10px 20px;
+        }
+
+        .nav1 a {
+            color: #fff;
+            text-align: center;
+            padding: 10px 15px;
+            text-decoration: none;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav1 a:hover {
+            background-color: #ddd;
+            color: #5a4979;
+        }
+
+        .menu-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .auth {
+            display: flex;
+            gap: 20px;
+        }
+
+        main {
+            padding: 2rem;
+        }
+
+        .images {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .images a {
+            width: 400px;
+            margin-bottom: 2rem;
+        }
+
+        .images a img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .images a img:hover {
+            transform: scale(1.05);
+        }
+
+        section {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+        }
+
+        h2 {
+            color: #4CAF50;
+        }
+
+        .footer {
+            background-color: #6d69aa;
+            color: rgb(238, 233, 233);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links,
+        .footer-address,
+        .footer-social {
+            flex: 1;
+            margin: 5px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin-bottom: 5px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #7FA1C3;
+        }
+
+        .footer-address {
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.5rem;
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+
+        .university-images {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .university-images a {
+            width: 350px;
+            margin-bottom: 1rem;
+        }
+
+        .university-images a img {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+        .uni-img{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .uni-img a {
+            width: 380px;
+            margin-bottom: 1rem;
+        }
+
+        .uni-img a img {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+        .un{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .un a {
+            width: 350px;
+            margin-bottom: 1rem;
+        }
+
+        .un a img {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+        .universityimg {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .universityimg a {
+            width: 350px;
+            margin-bottom: 1rem;
+        }
+
+        .universityimg a img {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+        .university{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .university a {
+            width: 350px;
+            margin-bottom: 1rem;
+        }
+
+        .university a img {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+        .univer{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .univer a {
+            width: 350px;
+            margin-bottom: 1rem;
+        }
+
+        .univer a img {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+        .unisity{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .unisity a {
+            width: 380px;
+            margin-bottom: 1rem;
+        }
+
+        .unisity a img {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+        .uni{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .uni a {
+            width: 400px;
+            margin-bottom: 1rem;
+        }
+
+        .uni a img {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        h2 {
+            color:  #5a4979;
+        }
+        header {
+            background: #3e497a;
+            color: #fff;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+            <h1> EduGuide - Your Study Abroad Partner</h1>
+        </header>
+
+    <div class="nav1">
+        <div class="menu-links">
+            <a href="http://localhost:8012/miniproject/aboutus.html">About Us</a>
+            <a href="http://localhost:8012/miniproject/display.php">Services</a>
+            <a href="http://localhost:8012/miniproject/country.html">Country</a>
+            <a href="http://localhost:8012/miniproject/career.php">Career</a>
+            <a href="http://localhost:8012/miniproject/disable2.php">Disability Friendly</a>
+            <a href="http://localhost:8012/miniproject/userreview.php">Reviews</a>
+            <a href="http://localhost:8012/miniproject/request_status.php">Status View</a>
+        </div>
+        <div class="auth">
+            <a href="http://localhost:8012/miniproject/gdulogin.php">Sign In</a>
+            <a href="logout.php" class="btn btn-warning" id="logoutBtn">Logout</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="images">
+            <a href="#australia">
+                <img src="aus.jpg" alt="Australia">
+            </a>
+            <a href="#canada">
+                <img src="canada.jpg" alt="Canada">
+            </a>
+            <a href="#germany">
+                <img src="germany.jpg" alt="Germany">
+            </a>
+            <a href="#ireland">
+                <img src="ire.jpg" alt="Ireland">
+            </a>
+        </div>
+
+        <section id="australia">
+            <h2>Australia</h2>
+            <div class="content">
+                <p><strong>Overview:</strong> Australia is known for its diverse culture, friendly locals, and high standard of living. It has world-class universities and beautiful landscapes.</p>
+                <p><strong>Why Study in Australia:</strong> Australia offers a high-quality education system, excellent research opportunities, and a vibrant student life. The country is also known for its welcoming environment and multicultural society.</p>
+                <ul>
+                    <li><strong>Official Name:</strong> Commonwealth of Australia</li>
+                    <li><strong>Population:</strong> 22.68 million</li>
+                    <li><strong>GDP:</strong> $1.521 trillion</li>
+                    <li><strong>Largest City:</strong> Sydney</li>
+                    <li><strong>Capital City:</strong> Canberra</li>
+                    <li><strong>Number of Universities:</strong> 39</li>
+                    <li><strong>Currency:</strong> Australian Dollar (AU$)</li>
+                    <li><strong>Literacy Rate:</strong> 100%</li>
+            
+                    <p><strong>THE UNIVERSITIES WE OFFER:</strong>The University Of Sydney, Monash University </p>
+                </ul>
+                <div class="image-container">
+                <div class="uni-img">
+                    <a href="https://www.sydney.edu.au" target="_blank">
+                        <img src="uni1.jpg" alt="University of Sydney">
+                        </div>
+                    </a>
+                        <div class="uni">
+                    
+                    <a href="https://www.monash.edu" target="_blank">
+                        <img src="uni2.jpg" alt="Monash University">
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="canada">
+            <h2>Canada</h2>
+            <div class="content">
+                <p><strong>Overview:</strong> Canada is renowned for its natural beauty, inclusive society, and top-ranked universities. It is a safe and friendly country with a high quality of life.</p>
+                <p><strong>Why Study in Canada:</strong> Canada offers affordable education, diverse programs, and excellent career opportunities. The country is known for its supportive immigration policies for international students.</p>
+                <ul>
+                    <li>Canada is a Federation of ten provinces (Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, Quebec, and Saskatchewan) and three territories (Northwest Territories, Yukon, and Nunavut).</li>
+                    <li><strong>Capital:</strong> Ottawa</li>
+                    <li><strong>Number of universities:</strong> 98</li>
+                    <li><strong>Temperature:</strong> Subarctic in the south and arctic in the north</li>
+                    <li><strong>Official Languages:</strong> English, French</li>
+                    <li><strong>Currency:</strong> CAD$</li>
+                    <p><strong>THE UNIVERSITIES WE OFFER:</strong>McGill University, George Brown College </p>
+                </ul>
+                <div class="image-container">
+                <div class="university-images">
+                    <a href="https://www.mcgill.ca" target="_blank">
+                        <img src="uni3.jpg" alt="McGill University">
+                        </a>
+                    </div>
+                    <div class="un">
+                    
+                    <a href="https://www.georgebrown.ca" target="_blank">
+                        <img src="uni4.jpg" alt="George Brown College">
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="germany">
+            <h2>Germany</h2>
+            <div class="content">
+                <p><strong>Overview:</strong> Germany is famous for its rich history, cultural heritage, and technological advancements. It is home to some of the oldest and most prestigious universities in Europe.</p>
+                <p><strong>Why Study in Germany:</strong> Germany offers tuition-free education at public universities, a strong focus on research and innovation, and a vibrant student life. The country also provides excellent job prospects for graduates.</p>
+                <ul>
+                    <li><strong>Name:</strong> Germany (Federal Republic of Germany)</li>
+                    <li><strong>Capital City:</strong> Berlin (3,440,441 pop.) (4,429,847 metro)</li>
+                    <li><strong>Population:</strong> 81,147,265 (2013 est.)</li>
+                    <li><strong>Ethnicity:</strong> German 91.5%, Turkish 2.4%, other 6.1% (largely Greek, Italian, Polish, Russian, Serbo-Croatian, Spanish)</li>
+                    <li><strong>GDP per capita:</strong> $39,100 (2012 EST.)</li>
+                    <li><strong>Language:</strong> German</li>
+                    <li><strong>Religion:</strong> Protestants 34%, Roman Catholic 34%, Muslim 3.7%, unaffiliated or other 28.3%</li>
+                    <p><strong>THE UNIVERSITIES WE OFFER:</strong>Technical University of Munich (TUM), The University of Freiburg.</p>
+                </ul>
+                <div class="image-container">
+                <div class="university">
+                    <a href="https://www.tum.de/en/" target="_blank">
+                        <img src="uni5.jpg" alt="Technical University of Munich">
+                    </a>
+                </div>
+                <div class="univer">
+                    <a href="https://www.uni-freiburg.de/" target="_blank">
+                        <img src="uni6.jpg" alt="University of Freiburg">
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="ireland">
+            <h2>Ireland</h2>
+            <div class="content">
+                <p><strong>Overview:</strong> Ireland is known for its rich cultural heritage, stunning landscapes, and friendly locals. It has a strong education system and vibrant cities.</p>
+                <ul>
+                    <li><strong>Language:</strong> English, Irish</li>
+                    <li>Ireland is the third largest island in Europe and the 28th in the world.</li>
+                    <li><strong>Capital of Ireland:</strong> Dublin</li>
+                    <li><strong>Main cities:</strong> Dublin, Belfast, Cork, Derry, Limerick, Galway, Craigavon</li>
+                    <li><strong>Population index:</strong> 6,378,000</li>
+                    <li><strong>Literacy rate:</strong> 99%</li>
+                    <li><strong>Currency:</strong> Euro (€)</li>
+                    <p><strong>THE UNIVERSITIES WE OFFER:</strong>Trinity College Dublin (TCD), University College Cork (UCC)  </p>
+                </ul>
+                <div class="image-container">
+                <div class="universityimg">
+                    <a href="https://www.tcd.ie" target="_blank">
+                        <img src="uni7.jpg" alt="Trinity College Dublin">
+                    </a>
+                </div>
+                <div class="unisity">
+                    <a href="https://www.ucc.ie" target="_blank">
+                        <img src="uni8.jpg" alt="University College Cork">
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    
+    <footer class="footer">
+        <div class="footer-links">
+            <h4>Links</h4>
+            <a href="home.html">Home</a>
+            <a href="display.php">Services</a>
+            <a href="#">Contact Us</a>
+            <a href="help.php">Help</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-address">
+            <p>123 EduGuide St,<br>
+                Learning City,<br>
+                Knowledge State, 12345</p>
+            <p>Contact Us: <br> +91 9876543210<br> +91 8765432109<br> +91 7654321098</p>
+            <p>&copy; 2024 Study Abroad Destinations</p>
+        </div>
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-facebook-square"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+
+    <script>
+        // Fade in subtitle after page load
+        document.addEventListener("DOMContentLoaded", function () {
+            const subtitle = document.getElementById("subtitle");
+            setTimeout(() => {
+                subtitle.style.opacity = "1"; // Fade in the subtitle
+                subtitle.style.transform = "translateY(0)";
+            }, 300); // Adjust delay as needed
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - EduGuide</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header Section */
+        .header1 {
+            background-color:  #5a4979;
+            color: #fff;
+            padding: 20px 0;
+            display: flex;
+            flex-direction: column; /* Stack title and subtitle */
+            align-items: center; /* Center align items */
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header1 h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: bold;
+            padding: 0;
+        }
+
+        .header1 h2 {
+            margin: 5px 0 0; /* Adjust margin */
+            font-size: 1.5rem; /* Font size for subtitle */
+            font-weight: normal; /* Normal weight for subtitle */
+            color: #dcdcdc; /* Lighter color for subtitle */
+            opacity: 0; /* Start hidden */
+            transform: translateY(20px); /* Slide from below */
+            transition: opacity 0.3s ease, transform 0.3s ease; /* Smooth transition */
+        }
+
+        /* Navigation Bar */
+        .nav1 {
+            display: flex;
+            justify-content: space-between;
+            background-color:#6d69aa;
+            padding: 10px 20px;
+        }
+
+        .nav1 a {
+            color: #fff;
+            text-align: center;
+            padding: 10px 15px;
+            text-decoration: none;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav1 a:hover {
+            background-color: #ddd;
+            color: #5a4979;
+        }
+
+        .menu-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .auth {
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Main Container */
+        .container1 {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            margin-top: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2rem;
+            color: #6d69aa;
+        }
+
+        /* Content Sections */
+        .content {
+            padding: 20px;
+            background: #fff;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .content.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #6d69aa;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+            flex-wrap: wrap;
+            margin-top: 50px;
+            border-top: 4px solid #5a4979;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            margin: 5px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin-bottom: 5px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #7FA1C3;
+        }
+
+        .footer-address {
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.5rem;
+        }
+
+        .footer-social {
+            display: flex;
+            align-items: center;
+        }
+
+        .social-icon {
+            color: white;
+            font-size: 1.5rem;
+            margin-left: 15px;
+            transition: color 0.3s;
+        }
+
+        .social-icon:hover {
+            color: #7FA1C3;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .nav1 {
+                flex-direction: column;
+            }
+
+            .menu-links,
+            .auth {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        header {
+            background: #3e497a;
+            color: #fff;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+    </style>
+</head>
+
+<body>
+   
+        <header>
+            <h1> EduGuide - Your Study Abroad Partner</h1>
+        </header>
+
+    <div class="nav1">
+        <div class="menu-links">
+            <a href="http://localhost:8012/miniproject/aboutus.html">About Us</a>
+            <a href="http://localhost:8012/miniproject/display.php">Services</a>
+            <a href="http://localhost:8012/miniproject/country.html">Country</a>
+            <a href="http://localhost:8012/miniproject/career.php">Career</a>
+            <a href="http://localhost:8012/miniproject/disable2.php">Disability Friendly</a>
+            <a href="http://localhost:8012/miniproject/userreview.php">Reviews</a>
+            <a href="http://localhost:8012/miniproject/request_status.php">Status View</a>
+        </div>
+        <div class="auth">
+            <a href="http://localhost:8012/miniproject/gdulogin.php">Sign In</a>
+            <a href="logout.php" class="btn btn-warning" id="logoutBtn">Logout</a>
+        </div>
+    </div>
+
+    <div class="container1">
+        <div class="content section-container active" id="company">
+            <h2>Our Company</h2>
+            <p><strong>EduGuide</strong> is dedicated to providing exceptional services and products to our valued customers. With years of experience in the industry, we strive to innovate and excel in everything we do.</p>
+        </div>
+
+        <div class="content section-container" id="mission">
+            <h2>Our Mission</h2>
+            <p>At <strong>EduGuide</strong>, our mission is to provide aspiring students with personalized and comprehensive assistance as they embark on their journey to study abroad. We aim to empower them to experience the profound impact of international education. We assist in selecting optimal programs and destinations, ensuring a seamless application process. Our dedication extends to equipping students adequately for a captivating academic and cross-cultural journey. Through tailored support, we facilitate a transformative educational experience, emphasizing the importance of global perspectives. We are committed to shaping students into well-prepared, culturally aware individuals ready to thrive in diverse academic and cultural environments.</p>
+        </div>
+
+        <div class="content section-container" id="vision">
+            <h2>Our Vision</h2>
+            <p>Our vision is to become the leading educational consultancy globally, helping students achieve their academic and career goals while embracing the richness of diverse cultures.</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <h4>Links</h4>
+            <a href="home.html">Home</a>
+            <a href="display.php">Services</a>
+            <a href="#">Contact Us</a>
+            <a href="help.php">Help</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-address">
+            <p>123 EduGuide St,<br>
+                Learning City,<br>
+                Knowledge State, 12345</p>
+            <p>Contact Us: <br> +91 9876543210<br> +91 8765432109<br> +91 7654321098</p>
+            <p>&copy; 2024 Study Abroad Destinations</p>
+        </div>
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-facebook-square"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const subtitle = document.getElementById('subtitle');
+            subtitle.style.opacity = '1';
+            subtitle.style.transform = 'translateY(0)'; // Slide into place
+        });
+
+        document.addEventListener('scroll', function () {
+            const elements = document.querySelectorAll('.content');
+            elements.forEach(element => {
+                const position = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+
+                if (position < windowHeight - 100) {
+                    element.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

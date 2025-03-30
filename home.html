@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <!-- Include Font Awesome for social icons -->
+    <script src="https://kit.fontawesome.com/7a241e819f.js" crossorigin="anonymous"></script>
+    <style>
+        /* General Body Style */
+        body {
+            font-family: Muli, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e6dada;
+        }
+
+        /* Header Section */
+        .header1 {
+            background-color: #5a4979;
+            color: #fff;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+
+        /* Title in Header */
+        .header1 h1 {
+            margin: 0; /* Ensure no margin for the title */
+            font-size: 2rem;
+            color: #ffffff;
+        }
+
+        /* Navigation Bar */
+        .nav1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #6d69aa;
+            padding: 0 20px;
+        }
+
+        /* Style for Links in Navigation Bar */
+        .nav1 a {
+            color: #fff;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav1 a:hover {
+            background-color: #ddd;
+            color: #6d69aa;
+        }
+
+        /* Main Navigation Links on Left */
+        .menu-links {
+            display: flex;
+            gap: 10px;
+        }
+
+        /* Authentication Links on Right */
+        .auth {
+            display: flex;
+            gap: 20px;
+            justify-content: flex-end; /* Aligns the auth links to the right */
+        }
+
+        .auth a {
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 16px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .auth a:hover {
+            background-color: #ddd;
+            color: #6482AD;
+        }
+
+        /* Content Section 
+        .content {
+            margin: 0; /* No margin for the content section 
+            text-align: center;
+        }
+
+        /* Carousel */
+        .carousel {
+            position: relative;
+            width: 100%;
+            height: 100vh; /* Full viewport height */
+            overflow: hidden;
+        }
+
+        .carousel img {
+            width: 100%;
+            height: 100vh; /* Full viewport height */
+            object-fit: cover; /* Ensures the image covers the entire area */
+        }
+        .carousel {
+        position: relative; /* Make the carousel a positioned element */
+       }
+
+.carousel-overlay {
+    position: absolute; /* Position the overlay over the images */
+    top: 30%; /* Center vertically */
+    left: 65%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Offset by half its width and height */
+    color: white; /* Set the text color */
+    text-align: center; /* Center text */
+    
+}
+
+.carousel-overlay h2 {
+    font-size: 3rem; /* Title size */
+    margin-bottom: 20px; /* Space below title */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Add a shadow for better readability */
+}
+
+.help-button {
+    padding: 10px 20px; /* Button padding */
+    background-color: #6d69aa; /* Button background color */
+    color: white; /* Button text color */
+    text-decoration: none; /* Remove underline */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s; /* Transition effect for hover */
+}
+
+.help-button:hover {
+    background-color: #7FA1C3; /* Change color on hover */
+}
+
+        /* Country Grid */
+        .country-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 20px;
+            padding: 40px;
+            justify-items: center;
+        }
+
+        .country-grid img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .country-grid img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #6d69aa;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links,
+        .footer-address,
+        .footer-social {
+            flex: 1;
+            margin: 5px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin-bottom: 5px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #7FA1C3;
+        }
+
+        .footer-address {
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.5rem;
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .social-icon {
+            color: white;
+            font-size: 1.5rem;
+            margin-left: 15px;
+            transition: color 0.3s;
+        }
+
+        .social-icon:hover {
+            color: #7FA1C3;
+        }
+
+        /* Why EduGuide Section */
+        .why-santamonica {
+            background-color: #f4f4f4;
+            padding: 40px;
+            margin: 40px 0;
+            text-align: left;
+        }
+
+        .why-santamonica h2 {
+            font-size: 2rem;
+            color: #5a4979;
+            margin-bottom: 20px;
+        }
+
+        .why-santamonica p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .why-santamonica ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .why-santamonica ul li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container1">
+        <!-- Header Section with Logo and Title -->
+        <div class="header1">
+            <div class="logo-container">
+             <h1>EduGuide</h1>
+            </div>
+        </div>
+
+        <!-- Navigation Bar with Links -->
+        <div class="nav1">
+            <!-- Left Section: Main Navigation Links -->
+            <div class="menu-links">
+                <a href="http://localhost:8012/miniproject/aboutus.html">About us</a>
+                <a href="http://localhost:8012/miniproject/display.php">Services</a>
+                <a href="http://localhost:8012/miniproject/country.html">Country</a>
+                <a href="http://localhost:8012/miniproject/career.php">Career</a>
+                <a href="http://localhost:8012/miniproject/disable2.php">Disability Friendly</a>
+                <a href="http://localhost:8012/miniproject/userreview.php">Reviews</a>
+                <a href="http://localhost:8012/miniproject/request.php">Status View</a>
+            </div>
+
+            <!-- Right Section: Authentication Links -->
+            <div class="auth">
+                <a href="http://localhost:8012/miniproject/gdulogin.php">Sign In</a>
+                <a href="logout.php" class="btn btn-warning" id="logoutBtn">Logout</a>
+            </div>
+        </div>
+    </div>             
+
+    <div class="content">
+        <div class="carousel">
+            <img src="h1.jpg" alt="Image 1">
+            <img src="home.jpg" alt="Image 2">
+            <img src="h2.jpg" alt="Image 3">
+            <img src="h3.jpg" alt="Image 4">
+            
+            <div class="carousel-overlay">
+                <h2>Achieving Excellence Together</h2>
+                <a href="http://localhost:8012/miniproject/help.php" class="help-button">Help to Study Abroad</a>
+            </div>
+        </div>
+    
+
+        <!-- Why EduGuide Section -->
+        <div class="why-santamonica">
+            <h2>Why EduGuide is the right overseas educational facilitator for you?</h2>
+            <p>Overseas education is a complex and confusing process regardless of whether you are looking for a master's, bachelor's, or diploma course. The process is highly competitive and requires high commitment and vigilance on your part while choosing an overseas education facilitator. Please brief through to know why we are the best bet if you are looking for a credible overseas education facilitator.</p>
+            <ul>
+                <li>20+ years of expertise in Overseas Education facilitation</li>
+                <li>Officially representing over 500+ top-notch institutions worldwide</li>
+                <li>International university trained professional and experienced counselors</li>
+                <li>Thousands of successful student base across the globe</li>
+                <li>The highest visa success rate in South India</li>
+                <li>Hosting direct interviews from University representatives</li>
+                <li>IELTS Registration center for British Council, Winner of numerous awards and commendations from foreign Universities and Governments</li>
+                <li>Authorized test center of Pearson’s Test of English (PTE) in Kerala and Professional partner – Pearson test of English-Academic</li>
+                <li>Education New Zealand recognized agency (ENZRA)</li>
+                <li>A strong network of branches across India</li>
+                <li>Coaching on IELTS, PTE, TOEFL</li>
+                <li>Pre-departure briefing & post-landing assistance</li>
+                <li>Dedicated travel desk for flight ticket booking at economical rates, forex, insurance on-campus & off-campus accommodation assistance, etc.</li>
+                <li>Tie-ups with prominent banks for expedited education loans</li>
+                <li>Organizers of South India’s largest Overseas Education Expo</li>
+            </ul>
+        </div>
+
+        <h1><strong>BEST DESTINATIONS</strong></h1>
+        <div class="country-grid">
+            <a href="https://www.canada.ca/en.html" target="_blank"><img src="canada.jpg" alt="Canada"></a>
+            <a href="https://www.australia.gov.au/" target="_blank"><img src="aus.jpg" alt="Australia"></a>
+            <a href="https://www.turkiye.gov.tr/" target="_blank"><img src="tur.jpg" alt="Turkey"></a>
+            <a href="https://www.gov.ie/" target="_blank"><img src="ire.jpg" alt="Ireland"></a>
+            <a href="https://www.getmyuni.com/articles/education-system-in-india" target="_blank"><img src="india.jpg" alt="Germany"></a>
+            <a href="https://www.usa.gov/" target="_blank"><img src="f3.jpg" alt="America"></a>
+        </div>
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer-links">
+            <h4>Links</h4>
+            <a href="home.html">Home</a>
+            <a href="display.php">Services</a>
+            <a href="#">Contact Us</a>
+            <a href="help.php">Help</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-address">
+            <p>123 EduGuide St,<br>
+               Learning City,<br>
+               Knowledge State, 12345<br>
+               Contact Us: +91 9876543210<br>
+               +91 8765432109<br>
+               +91 7654321098</p>
+            <p>&copy; 2024 Study Abroad Destinations</p>
+        </div>
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-facebook-square"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-square-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        // Carousel JavaScript
+        const images = document.querySelectorAll('.carousel img');
+        let currentIndex = 0;
+
+        function showNextImage() {
+            images[currentIndex].style.display = 'none';
+            currentIndex = (currentIndex + 1) % images.length;
+            images[currentIndex].style.display = 'block';
+        }
+
+        setInterval(showNextImage, 5000); // Change image every 5 seconds
+
+        document.getElementById('logoutBtn').addEventListener('click', function(event) {
+            // Prevent the default action of the link
+            event.preventDefault();
+            
+            // Show the alert message
+            alert('You are being logged out.');
+
+            // Redirect to the logout URL after a short delay (optional)
+            setTimeout(function() {
+                window.location.href = 'logout.php'; // Replace with your logout URL if needed
+            }, 1000); // Delay in milliseconds
+        });
+    </script>
+</body>
+</html>

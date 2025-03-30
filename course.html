@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduGuide - Courses Offered</title>
+    <style>
+        /* Basic styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #6d69aa ;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            flex: 1;
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+        }
+
+        section img {
+            width: 500px;
+            height: 400px;
+            border-radius: 8px;
+            display: block;
+            cursor: pointer;
+            margin: 0 auto; /* Center image horizontally */
+        }
+
+        .course-title {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 10px;
+            color: #6d69aa ;
+        }
+
+        .course-description {
+            display: none;
+            margin-top: 20px;
+            text-align: center;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease, display 0.5s ease;
+        }
+
+        .show-description .course-description {
+            display: block;
+            max-height: 1000px; /* Set a sufficiently large max-height */
+        }
+
+        .course-container {
+            display: flex;
+            align-items: center;
+            justify-content: center; /* Center content horizontally */
+            margin-top: 20px;
+            flex-direction: column; /* Stack image and description vertically */
+        }
+
+        .course-container img {
+            margin-bottom: 20px; /* Space between image and description */
+        }
+
+        footer {
+            background-color: #6d69aa ;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                width: 95%;
+            }
+
+            .course-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .course-container img {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Explore Our Courses</h1>
+    </header>
+    
+    <main>
+        <section id="computer-engineering">
+            <div class="course-container">
+                <a href="javascript:void(0)" onclick="toggleDescription('computer-engineering')">
+                    <img src="ce.jpg" alt="Computer Engineering">
+                </a>
+                <div>
+                    <div class="course-title">Computer Engineering</div>
+                    <div class="course-description">
+                        <p>Computer engineering is a dynamic and rapidly evolving field that bridges the gap between electrical engineering and computer science.
+                             Computer engineers design, develop, and maintain hardware and software systems, making sure they function perfectly to fulfill the ever-increasing needs of the digital age. 
+                             They work on developing embedded systems, designing integrated circuits, and designing and optimizing computer architecture. With their contributions to the creation of computers, cellphones, networking hardware, and other electronic devices, computer engineers are crucial to the progress of technology.
+                              From creating microprocessors and graphics processing units to developing software for data transfer, cybersecurity, and artificial intelligence, they work on a wide range of applications.
+                               Computer engineers, who have a solid background in mathematics, programming, and electronics, navigate the complexity of contemporary computers, spurring innovation and influencing how we use 
+                               and interact with technology in our daily lives.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="electrical-engineering">
+            <div class="course-container">
+                <a href="javascript:void(0)" onclick="toggleDescription('electrical-engineering')">
+                    <img src="ele.jpg" alt="Electrical Engineering">
+                </a>
+                <div>
+                    <div class="course-title">Electrical Engineering</div>
+                    <div class="course-description">
+                        <p>Electrical engineering is a dynamic field that studies, designs, and applies electrical technologies and systems. It is essential to modern society. Electrical engineers work in many different fields, such as electronics, control systems, power generation, and telecommunications. They are essential to the creation and upkeep of the electrical infrastructure that runs our daily operations. Electrical engineers contribute to technical developments by inventing effective power distribution networks, renewable energy systems, and cutting-edge electronic products and communication networks. Researching cutting-edge fields like robotics, AI, and the Internet of Things (IoT) is another aspect of the field. Electrical engineers use a broad range of tools and software to analyze, design, and optimize complex systems, building on their foundation in mathematics and physics. Electrical engineering is at the forefront of innovation in technology and will continue to shape automation, energy, and communication in the future.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="biomedical-science">
+            <div class="course-container">
+                <a href="javascript:void(0)" onclick="toggleDescription('biomedical-science')">
+                    <img src="bio.jpg" alt="Biomedical Science">
+                </a>
+                <div>
+                    <div class="course-title">Biomedical Science</div>
+                    <div class="course-description">
+                        <p>A biomedical science course is a type of multidisciplinary program that focuses on teaching students the biological and medical sciences with an emphasis on how they relate to human health and disease.Through their engagement with basic courses like cell biology, genetics, and biochemistry, students get a thorough understanding of the molecular pathways that underlie both health and disease. Anatomy, physiology, and pathophysiology are often covered in the curriculum to help students understand the workings of the human body and how diseases emerge. Critical thinking and scientific inquiry are promoted through the development of practical skills in medical imaging, pharmacology, and research methods. The course material incorporates ethical issues with biomedical research and healthcare. Numerous programs include possibilities for clinical experience, which connects theoretical knowledge to practical applications and equips graduates for a range of professional pathways in the pharmaceutical, healthcare, and research sectors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="pharmacy">
+            <div class="course-container">
+                <a href="javascript:void(0)" onclick="toggleDescription('pharmacy')">
+                    <img src="pharm.jpg" alt="Pharmacy">
+                </a>
+                <div>
+                    <div class="course-title">Pharmacy (Pharm D)</div>
+                    <div class="course-description">
+                        <p>A Doctor of Pharmacy (PharmD) program is a professional degree program that prepares individuals for a career as a pharmacist. A PharmD program is demanding and covers a broad range of pharmaceutical and clinical topics over the course of four years on average. Prior to moving on to pharmaceutical sciences like pharmacology and medicinal chemistry, students take foundational courses in chemistry, biology, and anatomy. Clinical rotations are another feature of the program that gives students practical experience in a variety of healthcare settings while teaching them about pharmaceutical therapy management, patient care, and working with healthcare professionals. The PharmD program places a strong emphasis on communication skills and the ethical aspects of pharmacy practice because pharmacists are essential to patients’ health. Graduates can contribute to the safe and efficient administration of pharmaceuticals within the healthcare system by working in a variety of environments, such as community pharmacies, hospitals, the pharmaceutical business, and regulatory bodies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="nursing">
+            <div class="course-container">
+                <a href="javascript:void(0)" onclick="toggleDescription('nursing')">
+                    <img src="nur.jpg" alt="Nursing">
+                </a>
+                <div>
+                    <div class="course-title">Nursing (BSN)</div>
+                    <div class="course-description">
+                        <p>A Bachelor of Science in Nursing (BSN) program is a comprehensive undergraduate degree designed to prepare individuals for a career in nursing. A BSN program normally lasts four years and includes both practical clinical experiences and theoretical education. Along with nursing-specific courses including pharmacology, pathophysiology, and nursing research, students also study basic sciences like anatomy, physiology, and microbiology. The curriculum places a strong emphasis on providing patients with care that is holistic and takes ethical and cultural sensitivity into account. Clinical rotations offer students exposure to a variety of healthcare settings and practical skills related to nursing practice. In order to become licensed registered nurses, BSN graduates must pass the National Council Licensure Examination for Registered Nurses (NCLEX-RN). The BSN is becoming more and more regarded as the recommended entry-level qualification for practicing professional nursing since it provides a solid basis for a variety of career options in the healthcare industry, such as positions in clinics, hospitals, community health, and specialty nursing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="medicine">
+            <div class="course-container">
+                <a href="javascript:void(0)" onclick="toggleDescription('medicine')">
+                    <img src="mbbs.jpg" alt="Medicine">
+                </a>
+                <div>
+                    <div class="course-title">Medicine (MBBS, MD)</div>
+                    <div class="course-description">
+                        <p>A Bachelor of Medicine, Bachelor of Surgery (MBBS) or Doctor of Medicine (MD) program is an extensive and rigorous course that prepares individuals for a career in medicine. Typically spanning five to six years, the program encompasses a blend of theoretical coursework and practical clinical training. Students learn the fundamentals of medical sciences such as anatomy, physiology, biochemistry, and pathology, progressing to more specialized subjects like internal medicine, surgery, pediatrics, and obstetrics & gynecology. Clinical rotations are integral to the program, providing hands-on experience in various healthcare settings, allowing students to apply their knowledge in real-world scenarios. Graduates of MBBS or MD programs are eligible to pursue licensure to practice as physicians after passing the relevant medical licensing exams. These programs provide a robust foundation in medicine, enabling graduates to become general practitioners, specialists, or pursue further training in various medical fields.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dentistry">
+            <div class="course-container">
+                <a href="javascript:void(0)" onclick="toggleDescription('dentistry')">
+                    <img src="dendist.jpg" alt="Dentistry">
+                </a>
+                <div>
+                    <div class="course-title">Dentistry (BDS, DDM)</div>
+                    <div class="course-description">
+                        <p>A Bachelor of Dental Surgery (BDS) or Doctor of Dental Medicine (DDM) program is an undergraduate professional degree program focused on training individuals for a career in dentistry. The curriculum, which usually lasts five years, combines clinical instruction with academic coursework. After studying basic sciences including anatomy, physiology, biochemistry, and dental anatomy, students advance to clinical courses in orthodontics, periodontics, oral surgery, and restorative dentistry. The program places a strong emphasis on oral disease diagnosis and treatment, prevention, and ethical issues in dentistry. Dental clinic clinical rotations give students practical experience that enables them to apply their theoretical understanding to patient care. Graduates from the program may pursue residencies or internships to further develop their specialization in fields like orthodontics or oral surgery. Graduates of the school who fulfill the requirements can become licensed dentists and practice in a variety of settings, such as private practices, hospitals, and community health centers, improving oral health and general well-being initiatives.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="llb">
+            <div class="course-container">
+                <a href="javascript:void(0)" onclick="toggleDescription('llb')">
+                    <img src="law.jpg" alt="Bachelor of Laws (LLB)">
+                </a>
+                <div>
+                    <div class="course-title">Bachelor of Laws (LLB)</div>
+                    <div class="course-description">
+                        <p>The Bachelor of Laws (LLB) program is an undergraduate degree designed to provide students with a comprehensive understanding of legal principles and practices. The three- to four-year LLB program includes a wide range of legal topics, such as criminal law, contract law, tort law, constitutional law, and legal research and writing. Pupils get the knowledge and abilities required for legal reasoning as well as the ability to evaluate and understand legal texts and case law. Professional accountability and legal ethics are also highlighted in the curriculum. Students may have the chance to gain real-world experience during the course through clerkships, internships, and moot court sessions. After completing an LLB program successfully, a person is eligible to sit for the bar exam in many jurisdictions, which opens up the possibility of becoming a practicing attorney or entering other legal specialties including corporate, public interest, or legal consulting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Additional sections can be added here -->
+        
+    </main>
+
+    <footer>
+        <p>© 2024 EduGuide. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleDescription(sectionId) {
+            var section = document.getElementById(sectionId);
+            section.classList.toggle('show-description');
+        }
+    </script>
+</body>
+</html>
